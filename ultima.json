@@ -1,0 +1,14 @@
+{
+ "app": "mando",
+ "version": "0.2.22",
+ "engine": "45.8.2",
+ "date": "2026-12-26",
+ "file": "paquetes/mando-0.2.22.bin",
+ "size": 3534683,
+ "sha256": "4c23ba448f10b705734927241c674164c79f2a2935eca88c6c5e8f7fd5ee66df",
+ "notes": [
+  "Los avisos de permisos ya dicen «Configuración del Sistema», como sale en tu Mac.",
+  "Es la primera versión que llega sola: si ves este aviso, las actualizaciones funcionan."
+ ],
+ "sig": "qY+5O6TsaPERdXcN/9sxlV8F0gJZhd0XBSeyURZomRsGPdkUhKm4Dh9UKi6BGh+72Nsq5NRKkASTJdBrJaS+CA=="
+}
