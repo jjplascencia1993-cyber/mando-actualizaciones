@@ -1,21 +1,20 @@
 {
  "app": "mando",
- "version": "0.7.0",
+ "version": "0.8.0",
  "engine": "45.8.2",
  "date": "2026-12-27",
- "file": "paquetes/mando-0.7.0.bin",
- "size": 5053810,
- "sha256": "3ef04011fa654a37f98b5dee3c4bf3d48a1744e8291af2b4e77ff8dc3946d36b",
+ "file": "paquetes/mando-0.8.0.bin",
+ "size": 5085794,
+ "sha256": "a5f7e3925f096201541dd5a9d56ca4103ebcc62524dd998b5f0683661c82e593",
  "notes": [
-  "El puntero lo dibuja tu celular, ahora también con Windows: va pegado a tu dedo aunque la imagen se atrase. Y cambia de forma: barrita donde se escribe, flechas en las orillas.",
-  "Juega con tu control: conéctalo por Bluetooth al celular o a tu iPad, y en una PC con Windows Steam lo ve como un control de Xbox. En una Mac funciona como teclado y ratón.",
-  "Si transmites con OBS: desde el celular ves cómo va, cambias de escena, silencias el micrófono, grabas y transmites. Y te avisa si se corta.",
-  "Los botones de un toque también manejan OBS: por ejemplo, uno que ponga tu escena de «Ahorita vuelvo».",
-  "Pantalla completa de verdad, acostado: el botón de las cuatro esquinas guarda la barra y no queda nada encima. Toca con tres dedos para sacarla otra vez.",
-  "Usa Mando como laptop: en un iPad o tableta parada, la pantalla de tu compu queda arriba y abajo sale un teclado completo con su trackpad.",
-  "Si tu teléfono se dobla, ponlo a medio doblar: la imagen queda en la mitad de arriba y el teclado en la de abajo.",
-  "Conéctale un teclado, un ratón o un lápiz a tu tableta o teléfono y úsalos aquí como si estuvieran en la compu.",
-  "En la ventana de Mando puedes pedir las versiones de prueba, para tenerlas antes que los demás."
+  "Con el teléfono acostado el menú es un solo botón: lo tocas y se despliega, lo vuelves a tocar y se guarda. Arrástralo a donde no te estorbe.",
+  "En Android, la barra blanca de arriba (la hora y la batería) se quita sola al acostarlo y regresa al pararlo.",
+  "Un solo puntero en la Mac: la imagen ya llega sin el suyo y lo dibuja siempre tu celular. En la pantalla de la Mac no cambia nada.",
+  "El lápiz del Galaxy (y el de iPad) toca justo donde lo apoyas: clics limpios, doble toque y arrastrar.",
+  "Cuando la imagen se traba, Mando mide de quién es: de la compu, del celular o de la señal. Si es la Mac buscando AirDrop, te abre ahí mismo el ajuste para apagarlo.",
+  "Si tu Android está en el mismo Wi-Fi y no entra, Mando te pide ahí mismo el permiso que le falta, con un botón.",
+  "Entrar desde la calle funciona en más redes: si la de tu celular no deja llegar directo, Mando le pide a tu módem una sola entrada hacia tu compu y la cierra en cuanto te desconectas.",
+  "En la ventana de Mando, en Ajustes › Desde cualquier lugar, puedes probar si tu módem ayuda, o apagarlo."
  ],
- "sig": "EqTVwA1AIRWgen+ZhquSFUOk079EZ/mstrxhdPnqTojee7QOH+kvpnVw3H5Ixt7P0C6Z+l8jd6yKD7dWoqvLAQ=="
+ "sig": "Uh28vNu74f+qd4NmDMFV0Bi+PN8IPhUfMP2nb9aOwGHeJNnkUdjPa7glcTZSsk1b5V/xfGGwcEIYoPnTVIo0CQ=="
 }
