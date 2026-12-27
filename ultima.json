@@ -1,21 +1,21 @@
 {
  "app": "mando",
- "version": "0.3.2",
+ "version": "0.7.0",
  "engine": "45.8.2",
- "date": "2026-12-26",
- "file": "paquetes/mando-0.3.2.bin",
- "size": 4990008,
- "sha256": "4142fc8495a6844189da806c6c7043149f4a9b71b7c17dfe7ac2a74c61ff0cde",
+ "date": "2026-12-27",
+ "file": "paquetes/mando-0.7.0.bin",
+ "size": 5053810,
+ "sha256": "3ef04011fa654a37f98b5dee3c4bf3d48a1744e8291af2b4e77ff8dc3946d36b",
  "notes": [
-  "Todo Mando estrena diseño: de noche es grafito y de día blanco, y cambia solo con tu teléfono.",
-  "Al abrirlo sale un inicio con tu compu en vivo, tus archivos recientes y tus botones.",
-  "Trae cualquier archivo de la compu y mándalo por WhatsApp o correo, o imprímelo desde el celular.",
-  "Botones de un toque: abre programas, páginas o archivos, o haz varias cosas seguidas.",
-  "Avisos: que terminó una descarga, que acabó un programa, que alguien desbloqueó la compu…",
-  "Entra desde cualquier lugar sin instalar nada más: ya no hace falta Tailscale.",
-  "Las ventanas y los archivos se arrastran con el dedo: espera un instante y muévelos.",
-  "Acostado, la imagen llena tu teléfono sola, y al pararlo la compu regresa a su forma.",
-  "Pantallas y clic derecho, a un toque en la barra y en el trackpad."
+  "El puntero lo dibuja tu celular, ahora también con Windows: va pegado a tu dedo aunque la imagen se atrase. Y cambia de forma: barrita donde se escribe, flechas en las orillas.",
+  "Juega con tu control: conéctalo por Bluetooth al celular o a tu iPad, y en una PC con Windows Steam lo ve como un control de Xbox. En una Mac funciona como teclado y ratón.",
+  "Si transmites con OBS: desde el celular ves cómo va, cambias de escena, silencias el micrófono, grabas y transmites. Y te avisa si se corta.",
+  "Los botones de un toque también manejan OBS: por ejemplo, uno que ponga tu escena de «Ahorita vuelvo».",
+  "Pantalla completa de verdad, acostado: el botón de las cuatro esquinas guarda la barra y no queda nada encima. Toca con tres dedos para sacarla otra vez.",
+  "Usa Mando como laptop: en un iPad o tableta parada, la pantalla de tu compu queda arriba y abajo sale un teclado completo con su trackpad.",
+  "Si tu teléfono se dobla, ponlo a medio doblar: la imagen queda en la mitad de arriba y el teclado en la de abajo.",
+  "Conéctale un teclado, un ratón o un lápiz a tu tableta o teléfono y úsalos aquí como si estuvieran en la compu.",
+  "En la ventana de Mando puedes pedir las versiones de prueba, para tenerlas antes que los demás."
  ],
- "sig": "m2Jskk04QDdiLgsHJerFibVdn9csPO2NFl3ScB/jOzNMDjvNaHcVHGoqS93+/OWcrhH0+WdgGWb/yPerdyQHDw=="
+ "sig": "EqTVwA1AIRWgen+ZhquSFUOk079EZ/mstrxhdPnqTojee7QOH+kvpnVw3H5Ixt7P0C6Z+l8jd6yKD7dWoqvLAQ=="
 }
