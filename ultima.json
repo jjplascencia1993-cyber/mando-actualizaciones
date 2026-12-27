@@ -1,14 +1,21 @@
 {
  "app": "mando",
- "version": "0.2.22",
+ "version": "0.3.2",
  "engine": "45.8.2",
  "date": "2026-12-26",
- "file": "paquetes/mando-0.2.22.bin",
- "size": 3534683,
- "sha256": "4c23ba448f10b705734927241c674164c79f2a2935eca88c6c5e8f7fd5ee66df",
+ "file": "paquetes/mando-0.3.2.bin",
+ "size": 4990008,
+ "sha256": "4142fc8495a6844189da806c6c7043149f4a9b71b7c17dfe7ac2a74c61ff0cde",
  "notes": [
-  "Los avisos de permisos ya dicen «Configuración del Sistema», como sale en tu Mac.",
-  "Es la primera versión que llega sola: si ves este aviso, las actualizaciones funcionan."
+  "Todo Mando estrena diseño: de noche es grafito y de día blanco, y cambia solo con tu teléfono.",
+  "Al abrirlo sale un inicio con tu compu en vivo, tus archivos recientes y tus botones.",
+  "Trae cualquier archivo de la compu y mándalo por WhatsApp o correo, o imprímelo desde el celular.",
+  "Botones de un toque: abre programas, páginas o archivos, o haz varias cosas seguidas.",
+  "Avisos: que terminó una descarga, que acabó un programa, que alguien desbloqueó la compu…",
+  "Entra desde cualquier lugar sin instalar nada más: ya no hace falta Tailscale.",
+  "Las ventanas y los archivos se arrastran con el dedo: espera un instante y muévelos.",
+  "Acostado, la imagen llena tu teléfono sola, y al pararlo la compu regresa a su forma.",
+  "Pantallas y clic derecho, a un toque en la barra y en el trackpad."
  ],
- "sig": "qY+5O6TsaPERdXcN/9sxlV8F0gJZhd0XBSeyURZomRsGPdkUhKm4Dh9UKi6BGh+72Nsq5NRKkASTJdBrJaS+CA=="
+ "sig": "m2Jskk04QDdiLgsHJerFibVdn9csPO2NFl3ScB/jOzNMDjvNaHcVHGoqS93+/OWcrhH0+WdgGWb/yPerdyQHDw=="
 }
