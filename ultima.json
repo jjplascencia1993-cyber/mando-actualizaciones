@@ -1,12 +1,15 @@
 {
  "app": "mando",
- "version": "0.8.0",
+ "version": "0.8.1",
  "engine": "45.8.2",
  "date": "2026-12-27",
- "file": "paquetes/mando-0.8.0.bin",
- "size": 5085794,
- "sha256": "a5f7e3925f096201541dd5a9d56ca4103ebcc62524dd998b5f0683661c82e593",
+ "file": "paquetes/mando-0.8.1.bin",
+ "size": 5092481,
+ "sha256": "3e9d77ed886910d772fe54ed4fde68f165c8bb387253e132e03eb9cfab5dc187",
  "notes": [
+  "Minimizar, abrir o cambiar de ventana se ve seguido en el celular y la tableta: ya no sale en cámara lenta ni se queda trabado cuando la señal da un tropiezo.",
+  "Acostado, y al acercar la imagen, todo se ve más nítido: ya llegan todos los pixeles que tu celular puede mostrar. Antes se quedaba corta y las letras salían borrosas.",
+  "El botón del menú siempre regresa al girar el teléfono, aunque lo hayas escondido con las cuatro esquinas.",
   "Con el teléfono acostado el menú es un solo botón: lo tocas y se despliega, lo vuelves a tocar y se guarda. Arrástralo a donde no te estorbe.",
   "En Android, la barra blanca de arriba (la hora y la batería) se quita sola al acostarlo y regresa al pararlo.",
   "Un solo puntero en la Mac: la imagen ya llega sin el suyo y lo dibuja siempre tu celular. En la pantalla de la Mac no cambia nada.",
@@ -14,7 +17,8 @@
   "Cuando la imagen se traba, Mando mide de quién es: de la compu, del celular o de la señal. Si es la Mac buscando AirDrop, te abre ahí mismo el ajuste para apagarlo.",
   "Si tu Android está en el mismo Wi-Fi y no entra, Mando te pide ahí mismo el permiso que le falta, con un botón.",
   "Entrar desde la calle funciona en más redes: si la de tu celular no deja llegar directo, Mando le pide a tu módem una sola entrada hacia tu compu y la cierra en cuanto te desconectas.",
-  "En la ventana de Mando, en Ajustes › Desde cualquier lugar, puedes probar si tu módem ayuda, o apagarlo."
+  "En la ventana de Mando, en Ajustes › Desde cualquier lugar, puedes probar si tu módem ayuda, o apagarlo.",
+  "En la ventana de Mando, en Ayuda, el reporte se pone al día solo mientras lo tienes abierto."
  ],
- "sig": "Uh28vNu74f+qd4NmDMFV0Bi+PN8IPhUfMP2nb9aOwGHeJNnkUdjPa7glcTZSsk1b5V/xfGGwcEIYoPnTVIo0CQ=="
+ "sig": "uKQXrUg0xetbPwpGZaOMR+3OVHy/CYn0mt9d7CYwYV3B6z4C/00t8Vc/es/yqqioNOvfQGANFrJVA8fPtGb0BQ=="
 }
