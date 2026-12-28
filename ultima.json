@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.8.1",
+ "version": "0.8.2",
  "engine": "45.8.2",
  "date": "2026-12-27",
- "file": "paquetes/mando-0.8.1.bin",
- "size": 5092481,
- "sha256": "3e9d77ed886910d772fe54ed4fde68f165c8bb387253e132e03eb9cfab5dc187",
+ "file": "paquetes/mando-0.8.2.bin",
+ "size": 5100749,
+ "sha256": "3172089a7d85c3df95978fef9e4926687528e8cd313672bff0c867da91b0e338",
  "notes": [
-  "Minimizar y abrir ventanas ya no se traba ni sale en cámara lenta.",
-  "Con el teléfono acostado se ve más nítido.",
-  "Acostado, el menú es un solo botón y siempre regresa al girar.",
-  "En Android, la barra blanca de arriba se quita sola.",
-  "El lápiz del Galaxy y el del iPad ya hacen bien los clics."
+  "Minimizar, abrir y mover ventanas se ve más parejo y llega más pronto.",
+  "Lo que arrastras y desplazas sigue mejor al dedo.",
+  "Si tu tableta o teléfono ya tiene sus años, la imagen se ajusta sola.",
+  "El aviso de versión nueva ya cabe completo en cualquier pantalla.",
+  "Acostado, el menú es un solo botón y siempre regresa al girar."
  ],
- "sig": "dI0d/P+65eteSImBV6+7zZe8yXj4ZtV5d+cJs+mHpxWhTWDcKn+1HU41e1MK6cnWEiGr63a7uKx8cRmys1nbCg=="
+ "sig": "9TwJyG83yrixYlaDxhNeSh4vCC9CGTBc5lakodwDaQWiWG7qoWi2jcyzJGhWX8XMCuIOz0Bl0q5u7KmV8XnxCA=="
 }
