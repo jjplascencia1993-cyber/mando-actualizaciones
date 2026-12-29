@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.8.2",
+ "version": "0.9.0",
  "engine": "45.8.2",
- "date": "2026-12-27",
- "file": "paquetes/mando-0.8.2.bin",
- "size": 5100749,
- "sha256": "3172089a7d85c3df95978fef9e4926687528e8cd313672bff0c867da91b0e338",
+ "date": "2026-12-29",
+ "file": "paquetes/mando-0.9.0.bin",
+ "size": 5121936,
+ "sha256": "ab590fc0834bd5d9257b52ca8b0d4623dac427f7b24ab37444208d28fed88c65",
  "notes": [
-  "Minimizar, abrir y mover ventanas se ve más parejo y llega más pronto.",
-  "Lo que arrastras y desplazas sigue mejor al dedo.",
-  "Si tu tableta o teléfono ya tiene sus años, la imagen se ajusta sola.",
-  "El aviso de versión nueva ya cabe completo en cualquier pantalla.",
-  "Acostado, el menú es un solo botón y siempre regresa al girar."
+  "Tus compus: todas en una pantalla, cada una con su escritorio en vivo.",
+  "Si nada más hay una prendida, Mando entra solo a esa.",
+  "La que está apagada se ve como la dejaste.",
+  "Desde ahí la bloqueas, la suspendes o le cambias el nombre, sin entrar.",
+  "Al tocar un aviso se abre la compu que lo mandó."
  ],
- "sig": "9TwJyG83yrixYlaDxhNeSh4vCC9CGTBc5lakodwDaQWiWG7qoWi2jcyzJGhWX8XMCuIOz0Bl0q5u7KmV8XnxCA=="
+ "sig": "Yy8s61vuyL3XFxpy21co5MzOK7r+Gq/jnEMHssTZXrzdKmgo9qn/LARIkRHUAp7ROak/mbtca8eBSL8uwNFEAg=="
 }
