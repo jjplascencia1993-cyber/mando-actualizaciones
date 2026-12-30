@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.9.0",
+ "version": "0.9.2",
  "engine": "45.8.2",
- "date": "2026-12-29",
- "file": "paquetes/mando-0.9.0.bin",
- "size": 5121936,
- "sha256": "ab590fc0834bd5d9257b52ca8b0d4623dac427f7b24ab37444208d28fed88c65",
+ "date": "2026-12-30",
+ "file": "paquetes/mando-0.9.2.bin",
+ "size": 5153815,
+ "sha256": "40a09db0e0438bf40800fb83da0165bb77ce10a2e6ebf9fe1c3c685983ba1a52",
  "notes": [
-  "Tus compus: todas en una pantalla, cada una con su escritorio en vivo.",
-  "Si nada más hay una prendida, Mando entra solo a esa.",
-  "La que está apagada se ve como la dejaste.",
-  "Desde ahí la bloqueas, la suspendes o le cambias el nombre, sin entrar.",
-  "Al tocar un aviso se abre la compu que lo mandó."
+  "Desde el celular ya puedes minimizar, cerrar o mover la ventana de Mando sin que se trabe.",
+  "Al actualizar desde el celular, Mando ya no se pone encima de lo que hay en la pantalla.",
+  "La pantalla se ve al entrar aunque el iPhone esté ahorrando batería.",
+  "Volumen con la tecla de verdad, botón para silenciar y barras de volumen y brillo.",
+  "El @ ya está a la vista en el teclado."
  ],
- "sig": "Yy8s61vuyL3XFxpy21co5MzOK7r+Gq/jnEMHssTZXrzdKmgo9qn/LARIkRHUAp7ROak/mbtca8eBSL8uwNFEAg=="
+ "sig": "98HVc6nYb4cA6fqi/IyRWXl4DBJihhNEP7QKGmYBRu+bSu8BNAsGDQ6a8N7ZOVE3MB07z9eCEPv0P7BqvXUXDA=="
 }
