@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.11.0",
+ "version": "0.11.1",
  "engine": "45.8.2",
  "date": "2026-12-30",
- "file": "paquetes/mando-0.11.0.bin",
- "size": 5281452,
- "sha256": "16ce50de4c5a617a0f07ab48598c24afd1f0ec2f1afb5736aff8eb437fa7b2d9",
+ "file": "paquetes/mando-0.11.1.bin",
+ "size": 5282460,
+ "sha256": "230f0dfd6a57532d6e537f1d716b67c80363795038fb62f1e55cc796f72a79f1",
  "notes": [
   "En vivo: lo que OBS está sacando, tus escenas, tu chat y guardar el clip.",
   "Crear: una rueda para recorrer tu video y los botones de tu programa.",
-  "Presentar: tus notas, la lámina que sigue, el reloj y un punto para apuntar.",
+  "Presentar, con PowerPoint o Keynote: tus notas, la que sigue, el reloj y un apuntador.",
   "Sala: control remoto para películas y música, y que se duerma sola.",
   "El inicio ya no parpadea, y la pregunta que contestas se quita en cuanto la tocas."
  ],
- "sig": "2PsEevhY8IsQA26RDPSST5Bn/3gRXYBRhnOelbTd5OWEtinksPhgnGvgYoBPDf6V1oUxB1B1O5whaMgJsIzjBg=="
+ "sig": "fWX3vyC7+8BlGeK+mFac9ASOmDZ3z2P2XhMhWZz6Ugq4S2KUppIpCL6YCHDNpxzweZrq0zygzMu/2g1yznmuDA=="
 }
