@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.11.1",
+ "version": "0.12.0",
  "engine": "45.8.2",
- "date": "2026-12-30",
- "file": "paquetes/mando-0.11.1.bin",
- "size": 5282460,
- "sha256": "230f0dfd6a57532d6e537f1d716b67c80363795038fb62f1e55cc796f72a79f1",
+ "date": "2026-12-31",
+ "file": "paquetes/mando-0.12.0.bin",
+ "size": 5287436,
+ "sha256": "acd1cc1e38f2076a635e5336f206fa76c8fdc41a5d75bdbb8caa59de57acd105",
  "notes": [
-  "En vivo: lo que OBS está sacando, tus escenas, tu chat y guardar el clip.",
-  "Crear: una rueda para recorrer tu video y los botones de tu programa.",
-  "Presentar, con PowerPoint o Keynote: tus notas, la que sigue, el reloj y un apuntador.",
-  "Sala: control remoto para películas y música, y que se duerma sola.",
-  "El inicio ya no parpadea, y la pregunta que contestas se quita en cuanto la tocas."
+  "En el teclado, la tecla «#+=» enseña todos los signos y los números de una vez",
+  "El guion, la coma y el punto ya están junto a las letras",
+  "Deja apretada una tecla con dos signos y sale el de abajo: el 7 da / y el 8 da (",
+  "Los signos chicos de las teclas ahora se leen bien",
+  "Acercar y alejar (⌘ o Ctrl con + y −) ya sirven en teclados en español"
  ],
- "sig": "fWX3vyC7+8BlGeK+mFac9ASOmDZ3z2P2XhMhWZz6Ugq4S2KUppIpCL6YCHDNpxzweZrq0zygzMu/2g1yznmuDA=="
+ "sig": "pemqadwQjXm50fcIdAzpp5jN3e1YKCAR7IY85Vij5vTOmoijDMhXwxmgrmyNu1IrVlspMd+eOE0t+hWi8SMVAQ=="
 }
