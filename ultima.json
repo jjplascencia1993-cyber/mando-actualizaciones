@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.9.3",
+ "version": "0.10.0",
  "engine": "45.8.2",
  "date": "2026-12-30",
- "file": "paquetes/mando-0.9.3.bin",
- "size": 5158581,
- "sha256": "5736b93774fe859e43283d623ff24ddc8fd58b96b9daa221678b63ca4a04e988",
+ "file": "paquetes/mando-0.10.0.bin",
+ "size": 5227935,
+ "sha256": "e653d3dd97e395b063dcdf4de1abb579af2d6bd7094f81b9683a414ab8f2ba2f",
  "notes": [
-  "Si Mando se queda trabado, a los 30 segundos se cierra y se vuelve a abrir solo.",
-  "Desde el celular ya puedes minimizar, cerrar o mover la ventana de Mando sin que se trabe.",
-  "La pantalla se ve al entrar aunque el iPhone esté ahorrando batería.",
-  "Volumen con la tecla de verdad, botón para silenciar y barras de volumen y brillo.",
-  "El @ ya está a la vista en el teclado."
+  "Escoge para qué usas tu compu: Trabajo, Juegos o IA. El inicio se acomoda a eso.",
+  "Juegos: se abren en una pantalla extra y los juegas en el celular, con botones encima.",
+  "Lo que pregunta tu compu, y Claude o Codex, lo contestas desde el celular.",
+  "Avisos nuevos: ya se exportó tu video, ya se bajó tu juego, o cambió lo que marques.",
+  "En Macs con el macOS más nuevo, la pantalla a la medida ya aparece a la primera."
  ],
- "sig": "fuddCFF4ZuoMn0PDJpjZN5VFksM0Lx1BvEc52I7mWf66ab8ydkAj3dOECSbddcbi54ozkSim6VIkKV0jgbW5Cg=="
+ "sig": "Qc+mPybq3cWyt+lbvt0iKu6zg6sVctwcFjjFvSOJ0yXC38HMdpdnsmjTnSFSPv3bYqZh6F1eCrvnAasRssICDQ=="
 }
