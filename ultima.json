@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.10.0",
+ "version": "0.11.0",
  "engine": "45.8.2",
  "date": "2026-12-30",
- "file": "paquetes/mando-0.10.0.bin",
- "size": 5227935,
- "sha256": "e653d3dd97e395b063dcdf4de1abb579af2d6bd7094f81b9683a414ab8f2ba2f",
+ "file": "paquetes/mando-0.11.0.bin",
+ "size": 5281452,
+ "sha256": "16ce50de4c5a617a0f07ab48598c24afd1f0ec2f1afb5736aff8eb437fa7b2d9",
  "notes": [
-  "Escoge para qué usas tu compu: Trabajo, Juegos o IA. El inicio se acomoda a eso.",
-  "Juegos: se abren en una pantalla extra y los juegas en el celular, con botones encima.",
-  "Lo que pregunta tu compu, y Claude o Codex, lo contestas desde el celular.",
-  "Avisos nuevos: ya se exportó tu video, ya se bajó tu juego, o cambió lo que marques.",
-  "En Macs con el macOS más nuevo, la pantalla a la medida ya aparece a la primera."
+  "En vivo: lo que OBS está sacando, tus escenas, tu chat y guardar el clip.",
+  "Crear: una rueda para recorrer tu video y los botones de tu programa.",
+  "Presentar: tus notas, la lámina que sigue, el reloj y un punto para apuntar.",
+  "Sala: control remoto para películas y música, y que se duerma sola.",
+  "El inicio ya no parpadea, y la pregunta que contestas se quita en cuanto la tocas."
  ],
- "sig": "Qc+mPybq3cWyt+lbvt0iKu6zg6sVctwcFjjFvSOJ0yXC38HMdpdnsmjTnSFSPv3bYqZh6F1eCrvnAasRssICDQ=="
+ "sig": "2PsEevhY8IsQA26RDPSST5Bn/3gRXYBRhnOelbTd5OWEtinksPhgnGvgYoBPDf6V1oUxB1B1O5whaMgJsIzjBg=="
 }
