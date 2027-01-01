@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.13.0",
+ "version": "0.14.0",
  "engine": "45.8.2",
- "date": "2026-12-31",
- "file": "paquetes/mando-0.13.0.bin",
- "size": 5305966,
- "sha256": "e40d31503a2f30c03e35714b09983094d29d10ae2919cf3e6a4b9e0c61ee5d08",
+ "date": "2027-01-01",
+ "file": "paquetes/mando-0.14.0.bin",
+ "size": 5465325,
+ "sha256": "b55558bc3e7e1f90f868dfb09d20dcfdad01060e082a2df137f2745227710432",
  "notes": [
-  "Mac bloqueada: ves su pantalla de bloqueo y entras con Face ID o con tu huella",
-  "Con el teléfono parado, la pantalla va de orilla a orilla, y más grande si la jalas",
-  "Mando se puede abrir solo al iniciar sesión, por si tu compu se reinicia",
-  "El aviso de cortes ya no sale en falso cuando tu internet está bien",
-  "Si la pantalla de la Mac estaba apagada, Mando la prende al entrar"
+  "Entra a tu PC con Windows bloqueada desde el celular, con Face ID o tu huella",
+  "¿Se reinició? También entras, en la PC y en la Mac, sin ir a donde está",
+  "Windows pide permiso una sola vez: lo prendes en Ajustes › Seguridad",
+  "En la Mac, Ajustes › Seguridad te dice qué falta para dejarla lista",
+  "Hay un botón para reiniciar la compu desde el celular"
  ],
- "sig": "dsKwoMKUvPw6ReWDmqtcnt8CyyuVE0x0MBXWI7MRPTwIgYCFEX2JaODdA3yDbSsWoPw9B1IKkQ4KHZ7vUCMPAA=="
+ "sig": "8tvluy3w2vhUY93wyQkR2Sc5nQUZon4iMEWVaYX30YlapTliqMTydqFSdX5JyBuxq/1y17YjJJK6VWJ4S/W6Ag=="
 }
