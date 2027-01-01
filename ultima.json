@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.12.0",
+ "version": "0.13.0",
  "engine": "45.8.2",
  "date": "2026-12-31",
- "file": "paquetes/mando-0.12.0.bin",
- "size": 5287436,
- "sha256": "acd1cc1e38f2076a635e5336f206fa76c8fdc41a5d75bdbb8caa59de57acd105",
+ "file": "paquetes/mando-0.13.0.bin",
+ "size": 5305966,
+ "sha256": "e40d31503a2f30c03e35714b09983094d29d10ae2919cf3e6a4b9e0c61ee5d08",
  "notes": [
-  "En el teclado, la tecla «#+=» enseña todos los signos y los números de una vez",
-  "El guion, la coma y el punto ya están junto a las letras",
-  "Deja apretada una tecla con dos signos y sale el de abajo: el 7 da / y el 8 da (",
-  "Los signos chicos de las teclas ahora se leen bien",
-  "Acercar y alejar (⌘ o Ctrl con + y −) ya sirven en teclados en español"
+  "Mac bloqueada: ves su pantalla de bloqueo y entras con Face ID o con tu huella",
+  "Con el teléfono parado, la pantalla va de orilla a orilla, y más grande si la jalas",
+  "Mando se puede abrir solo al iniciar sesión, por si tu compu se reinicia",
+  "El aviso de cortes ya no sale en falso cuando tu internet está bien",
+  "Si la pantalla de la Mac estaba apagada, Mando la prende al entrar"
  ],
- "sig": "pemqadwQjXm50fcIdAzpp5jN3e1YKCAR7IY85Vij5vTOmoijDMhXwxmgrmyNu1IrVlspMd+eOE0t+hWi8SMVAQ=="
+ "sig": "dsKwoMKUvPw6ReWDmqtcnt8CyyuVE0x0MBXWI7MRPTwIgYCFEX2JaODdA3yDbSsWoPw9B1IKkQ4KHZ7vUCMPAA=="
 }
