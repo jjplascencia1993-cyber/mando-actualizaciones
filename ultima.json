@@ -1,17 +1,17 @@
 {
  "app": "mando",
- "version": "0.14.0",
+ "version": "0.15.0",
  "engine": "45.8.2",
  "date": "2027-01-01",
- "file": "paquetes/mando-0.14.0.bin",
- "size": 5465325,
- "sha256": "b55558bc3e7e1f90f868dfb09d20dcfdad01060e082a2df137f2745227710432",
+ "file": "paquetes/mando-0.15.0.bin",
+ "size": 5483443,
+ "sha256": "e5869c96334a469b0e5823a06ac9c3b91b8b357b35910cc329297d49113a9ce2",
  "notes": [
-  "Entra a tu PC con Windows bloqueada desde el celular, con Face ID o tu huella",
-  "¿Se reinició? También entras, en la PC y en la Mac, sin ir a donde está",
-  "Windows pide permiso una sola vez: lo prendes en Ajustes › Seguridad",
-  "En la Mac, Ajustes › Seguridad te dice qué falta para dejarla lista",
-  "Hay un botón para reiniciar la compu desde el celular"
+  "Al dar permiso en una PC con Windows, tu teléfono la comprueba con un código de 6 cifras",
+  "El código sale en la pantalla de bloqueo de la PC y lo escribes en tu teléfono",
+  "Si ya habías dado ese permiso, hay que darlo otra vez: Ajustes › Seguridad",
+  "En una Mac, la primera vez te pregunta si la compu es una Mac",
+  "PC recién reiniciada: si el primer intento no entra, su pantalla se sigue viendo"
  ],
- "sig": "8tvluy3w2vhUY93wyQkR2Sc5nQUZon4iMEWVaYX30YlapTliqMTydqFSdX5JyBuxq/1y17YjJJK6VWJ4S/W6Ag=="
+ "sig": "bZpNb2uxda+8ojwxz9oLqRnvNtk/IuYUiSqtxrzfcQYj1HONz8wh773WlSIMJz3435f/O3WAqfzQ7FMj2izBDg=="
 }
